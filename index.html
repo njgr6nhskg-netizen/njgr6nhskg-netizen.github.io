@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>12월, 매일 쓰는 물건 6선 | 쿠팡 파트너스 큐레이션</title>
-<meta name="description" content="직접 써 보고 다시 살 만한 생활 물건 6개만 골라 가격과 이유를 한 페이지에 정리했습니다.">
+<title>자취·생활 꿀템 6선 | 쿠팡 파트너스 큐레이션</title>
+<meta name="description" content="자취방에 바로 쓸 만한 생활 물건 6개를 주방·생활·수납으로 나눠 가격과 고른 이유를 한 페이지에 정리했습니다.">
 <!-- 공유 미리보기 ─ og:image가 비어 있으면 공유할 때 빈 카드가 뜹니다.
      표지 이미지를 호스팅한 뒤 아래 content="" 안에 주소를 넣어 주세요. (예: https://내도메인/cover.png) -->
-<meta property="og:title" content="12월, 매일 쓰는 물건 6선 | 쿠팡 파트너스 큐레이션">
-<meta property="og:description" content="직접 써 보고 다시 살 만한 생활 물건 6개만 골라 가격과 이유를 한 페이지에 정리했습니다.">
+<meta property="og:title" content="자취·생활 꿀템 6선 | 쿠팡 파트너스 큐레이션">
+<meta property="og:description" content="자취방에 바로 쓸 만한 생활 물건 6개를 주방·생활·수납으로 나눠 가격과 고른 이유를 한 페이지에 정리했습니다.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="">
 <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
@@ -45,8 +45,6 @@
   --cpb-btn-ink:#ffffff;
   --cpb-off-bg:#e9ecf1;
   --cpb-off-ink:#6f7784;
-  --cpb-tip-bg:#fff7f3;
-  --cpb-tip-line:#f6d3c8;
   --cpb-shadow:0 1px 2px rgba(16,24,40,.04), 0 10px 24px -16px rgba(16,24,40,.3);
 
   box-sizing:border-box;
@@ -95,8 +93,6 @@
     --cpb-btn-ink:#0d1015;
     --cpb-off-bg:#1d222a;
     --cpb-off-ink:#8b93a1;
-    --cpb-tip-bg:#1b1411;
-    --cpb-tip-line:#4a2a20;
     --cpb-shadow:none;
   }
 }
@@ -121,26 +117,7 @@
 #cpb .cpb-sub b{font-weight:700;color:var(--cpb-ink)}
 #cpb .cpb-dot{width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.55}
 
-/* ── 4. 팁 카드 ────────────────────────────────────────────────────── */
-#cpb .cpb-tip{
-  display:flex;align-items:flex-start;gap:10px;
-  margin-top:18px;padding:13px 14px;
-  background:var(--cpb-tip-bg);
-  border:1px solid var(--cpb-tip-line);
-  border-radius:14px;
-}
-#cpb .cpb-tip-mark{
-  flex:0 0 auto;width:26px;height:26px;border-radius:9px;
-  background:var(--cpb-accent);color:#fff;
-  display:flex;align-items:center;justify-content:center;
-}
-#cpb .cpb-tip-mark svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-#cpb .cpb-tip p{font-size:12.5px;line-height:1.62;color:var(--cpb-ink2)}
-#cpb .cpb-tip strong{display:block;margin-bottom:2px;font-size:12px;font-weight:800;color:var(--cpb-ink)}
-/* 다크 모드에서는 강조색이 밝아지므로 아이콘을 어둡게 뒤집습니다 */
-@media (prefers-color-scheme: dark){#cpb .cpb-tip-mark{color:#17100d}}
-
-/* ── 5. 카테고리 탭 ────────────────────────────────────────────────── */
+/* ── 4. 카테고리 탭 ────────────────────────────────────────────────── */
 #cpb .cpb-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 12px}
 #cpb .cpb-tab{
   min-height:36px;padding:8px 14px;border-radius:999px;
@@ -153,7 +130,7 @@
   background:var(--cpb-btn-bg);border-color:var(--cpb-btn-bg);color:var(--cpb-btn-ink);
 }
 
-/* ── 6. 상품 카드 ──────────────────────────────────────────────────── */
+/* ── 5. 상품 카드 ──────────────────────────────────────────────────── */
 #cpb .cpb-list{display:grid;gap:10px}
 #cpb .cpb-card{
   display:block;
@@ -194,7 +171,7 @@
 #cpb .cpb-now{font-size:18px;font-weight:800;letter-spacing:-0.035em;color:var(--cpb-ink)}
 #cpb .cpb-was{font-size:12px;color:var(--cpb-ink2);text-decoration:line-through}
 
-/* ── 7. 버튼 : 링크가 있으면 '최저가 보기', 없으면 '준비 중' ──────────── */
+/* ── 6. 버튼 : 링크가 있으면 '최저가 보기', 없으면 '준비 중' ──────────── */
 #cpb .cpb-btn{
   display:flex;align-items:center;justify-content:center;gap:5px;
   width:100%;min-height:44px;margin-top:10px;padding:0 14px;
@@ -212,7 +189,7 @@
   cursor:default;
 }
 
-/* ── 8. 고지 문구 (맨 아래 고정) ───────────────────────────────────── */
+/* ── 7. 고지 문구 (맨 아래 고정) ───────────────────────────────────── */
 #cpb .cpb-foot{margin-top:16px;padding:13px 14px;border:1px dashed var(--cpb-line);border-radius:14px;background:var(--cpb-card)}
 #cpb .cpb-caution{margin-bottom:7px;font-size:11px;line-height:1.6;color:var(--cpb-ink2);opacity:.9}
 #cpb .cpb-disclosure{font-size:11.5px;font-weight:600;line-height:1.65;color:var(--cpb-ink2)}
@@ -221,7 +198,7 @@
   #cpb *{transition:none !important;animation:none !important}
 }
 
-/* ── 9. 스킨 충돌 방어 : 블로그 스킨이 h1·h2에 걸어둔 규칙보다 우선 ────── */
+/* ── 8. 스킨 충돌 방어 : 블로그 스킨이 h1·h2에 걸어둔 규칙보다 우선 ────── */
 #cpb#cpb .cpb-title{font-size:22px;line-height:1.34;letter-spacing:-0.035em;color:var(--cpb-ink);margin:9px 0 0}
 #cpb#cpb .cpb-name{font-size:14.5px;line-height:1.42;letter-spacing:-0.025em;color:var(--cpb-ink);margin:0}
 </style>
@@ -229,8 +206,7 @@
 <div id="cpb" role="region" aria-label="쿠팡 파트너스 최저가 큐레이션">
   <header>
     <p class="cpb-kicker">쿠팡 파트너스 · 오늘의 큐레이션</p>
-    <!-- ▼ 주제 : 한 줄로 바꿔 주세요 -->
-    <h1 class="cpb-title">12월, 매일 쓰는 물건 6선</h1>
+    <h1 class="cpb-title">자취·생활 꿀템 6선</h1>
     <div class="cpb-sub">
       <!-- ▼ 발행일로 바꿔 주세요 -->
       <time datetime="2026-12-14">2026년 12월 14일 월요일</time>
@@ -238,16 +214,6 @@
       <span><b id="cpbTotal">6</b>개 상품</span>
     </div>
   </header>
-
-  <div class="cpb-tip">
-    <span class="cpb-tip-mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24"><path d="M9.5 17.6h5M10.6 20.6h2.8"/><path d="M12 3.4a6.1 6.1 0 0 0-3.5 11c.5.4.9 1.1.9 1.9v.4h5.2v-.4c0-.8.4-1.5.9-1.9A6.1 6.1 0 0 0 12 3.4Z"/></svg>
-    </span>
-    <p>
-      <strong>사용법</strong>
-      가격은 숫자만 바꾸면 할인율이 자동으로 다시 계산됩니다. 링크를 아직 채우지 못한 상품은 숨기지 말고 '준비 중'으로 두세요.
-    </p>
-  </div>
 
   <div class="cpb-tabs" id="cpbTabs" role="group" aria-label="카테고리 필터"></div>
 
@@ -272,58 +238,58 @@
    ───────────────────────────────────────────────────────────────────── */
 const HOT_DEALS = [
   {
-    name: '로지텍 무소음 무선마우스 M330',
-    price: 24900,
-    was: 39000,
-    cat: '디지털',
-    reason: '클릭 소리가 거의 없어 새벽 작업이나 도서관에서도 눈치 보이지 않습니다.',
-    url: '',
-    image: ''
-  },
-  {
-    name: '샤오미 LED 스탠드 조명 프로',
-    price: 32900,
-    was: 49900,
-    cat: '디지털',
-    reason: '색온도 4단계에 밝기 조절까지, 모니터 옆 눈부심 없이 쓰기 좋습니다.',
-    url: '',
-    image: ''
-  },
-  {
-    name: '락앤락 밀폐용기 12종 세트',
-    price: 21900,
-    was: 34900,
+    name: '코멧 국내생산 BPA FREE 밀폐용기 10조 세트',
+    price: 22990,
+    was: 34270,
     cat: '주방',
-    reason: '반찬통 사이즈를 통일하니 냉장고 정리 시간이 눈에 띄게 줄었습니다.',
-    url: '',
-    image: ''
+    reason: '400ml부터 1300ml까지 크기별 10개 구성이라 남은 반찬·밀키트·불린 쌀까지 한 번에 나눠 담기 좋습니다.',
+    url: 'https://link.coupang.com/a/jtrZCbAbPo',
+    image: 'https://thumbnail12.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/6255405142952639-d67be2ad-fa6f-4942-9c42-85aaf99f23df.jpg'
   },
   {
-    name: '테팔 무쇠 프라이팬 24cm',
-    price: 34900,
-    was: 59000,
+    name: '필립스 3000 시리즈 무선 전기 주전자 HD9318/00',
+    price: 27300,
+    was: 45000,
     cat: '주방',
-    reason: '코팅이 벗겨질 걱정 없이 오래 쓰는 팬, 가스와 인덕션 모두 됩니다.',
-    url: '',
-    image: ''
+    reason: '1.7L에 스테인리스 평면 열판, 끓으면 자동으로 꺼지고 360도 받침대라 어느 손으로든 올려놓기만 하면 됩니다.',
+    url: 'https://link.coupang.com/a/jtr2fTceOG',
+    image: 'https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1741877828579565-2c18e141-f9ed-4c88-b3b7-9e215a28bb89.jpg'
   },
   {
-    name: '오아 무선 미니 가습기',
-    price: 28900,
-    was: 39900,
+    name: '신일 초음파 가습기 SUH-S240GE',
+    price: 31900,
+    was: 79900,
     cat: '생활',
-    reason: '물통 교체 없이 8시간, 건조한 사무실 책상 위에 두기 딱 좋습니다.',
-    url: '',
-    image: ''
+    reason: '2.4L 물통에 약 12시간 가동, 위에서 물을 부으면 되는 상부급수식이라 겨울 원룸 건조함 채우기 좋습니다.',
+    url: 'https://link.coupang.com/a/jtr3RDKdfU',
+    image: 'https://t4a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/11/12/17/7/8b69b4d7-7755-4939-97d6-854cb75ca629.jpg'
   },
   {
-    name: '르메이오 무타공 3단 욕실선반',
-    price: 19900,
-    was: 32000,
+    name: '신일 EMF 전기요 SEB-H110CP 싱글 (100 x 180 cm)',
+    price: 44840,
+    was: 83000,
     cat: '생활',
-    reason: '못을 박지 않고 붙이는 선반이라 원룸 벽에 부담이 없습니다.',
-    url: '',
-    image: ''
+    reason: '전자파 저감(EMF)을 내세운 제품에 1인용 100x180cm 사이즈, 난방비 아끼며 잠자리만 따뜻하게 쓰기 딱 맞습니다.',
+    url: 'https://link.coupang.com/a/jtr5Gx9QHs',
+    image: 'https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/prod/7a8f92bb-5768-4e76-a7b7-6c76ed66d9a2_fixing_v2.png'
+  },
+  {
+    name: '코멧 국내생산 폭 넓은 모던 서랍장 화이트 3단',
+    price: 23590,
+    was: 43000,
+    cat: '수납',
+    reason: '폭이 넓은 3단이라 속옷·양말·문구까지 나눠 담기 좋고, 화이트라 원룸 어디에 놓아도 튀지 않습니다.',
+    url: 'https://link.coupang.com/a/jtr7i2pe44',
+    image: 'https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/9730562927529-95a84ba9-293f-4a1a-93df-8fcf3eb29c68.jpg'
+  },
+  {
+    name: '로렌드 초강력 흡착식 무타공 욕실선반 다크 그레이',
+    price: 13900,
+    was: 30000,
+    cat: '수납',
+    reason: '못이나 접착제 없이 흡착판으로 붙이는 선반이라 벽에 구멍을 내지 않고, 이사 갈 때 그대로 떼어 챙길 수 있습니다.',
+    url: 'https://link.coupang.com/a/jtr9w7Rx7c',
+    image: 'https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/ed53/77c6f854e29e7533242319c62ddc958896a79d17bfb3fd3c9b3f6d77e12c.jpg'
   }
 ];
 
@@ -334,7 +300,8 @@ const HOT_DEALS = [
   const ICONS = {
     '디지털': '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.75" y="4.25" width="18.5" height="12.5" rx="2"/><path d="M9 20.5h6M12 16.75V20.5"/></svg>',
     '주방': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.25 9.5h15.5v5.25a4.5 4.5 0 0 1-4.5 4.5h-6.5a4.5 4.5 0 0 1-4.5-4.5V9.5Z"/><path d="M2.5 9.5h19"/><path d="M9.5 6.4c0-1.15 1-1.55 1-2.9M13.75 6.4c0-1.15 1-1.55 1-2.9"/></svg>',
-    '생활': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.25c2.9 3.9 5.75 6.4 5.75 9.6a5.75 5.75 0 0 1-11.5 0c0-3.2 2.85-5.7 5.75-9.6Z"/><path d="M9.6 13.4a2.45 2.45 0 0 0 2.45 2.45"/></svg>'
+    '생활': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.25c2.9 3.9 5.75 6.4 5.75 9.6a5.75 5.75 0 0 1-11.5 0c0-3.2 2.85-5.7 5.75-9.6Z"/><path d="M9.6 13.4a2.45 2.45 0 0 0 2.45 2.45"/></svg>',
+    '수납': '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.25" y="4.25" width="17.5" height="15.5" rx="2"/><path d="M3.25 10h17.5M3.25 14.75h17.5M10.1 7.1v.9M10.1 12.4v.9M10.1 16.9v.9"/></svg>'
   };
   const ICON_FALLBACK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 8.4h11.2l1 11.6H5.4l1-11.6Z"/><path d="M9.3 8.4V6.9a2.7 2.7 0 0 1 5.4 0v1.5"/></svg>';
 
@@ -356,12 +323,12 @@ const HOT_DEALS = [
     return text + '원';
   }
 
-  // 할인율 자동 계산 : 24900 / 39000 → 36
+  // 할인율 자동 계산 : 22990 / 34270 → 32  (쿠팡 표기처럼 소수점은 버림 = 과장 없음)
   function discountRate(priceValue, wasValue) {
     const price = toNumber(priceValue);
     const was = toNumber(wasValue);
     if (!price || !was || was <= price) return 0;
-    const rate = Math.round((1 - price / was) * 100);
+    const rate = Math.floor((1 - price / was) * 100);
     return (rate > 0 && rate < 100) ? rate : 0;
   }
 
